@@ -1,4 +1,4 @@
-// Floating chat widget for the portfolio RAG bot (spec §5, decisions D6, D12).
+// Floating chat widget for the portfolio RAG bot.
 // All model and user text is rendered with textContent, never as HTML.
 
 import {
@@ -131,7 +131,7 @@ function start(root) {
       } else if (msg.type === "data") {
         const event = msg.data?.[0] || {};
         if (event.error) {
-          // rate_limited: this visitor hit the per-visitor limit (D28); busy: the model API is rate-limited
+          // rate_limited: this visitor hit the per-visitor limit; busy: the model API is rate-limited
           const kind = { unavailable: "unavailable", rate_limited: "quota" }[event.error] || "error";
           throw failure(kind, event.error);
         }
@@ -173,7 +173,7 @@ function start(root) {
       const terminal = err.kind === "quota" || err.kind === "unavailable";
       if (!isRetry && !terminal) {
         busy = false;
-        return await ask(check.value, true); // one automatic retry (D12)
+        return await ask(check.value, true); // one automatic retry
       }
       console.error("chatbot:", err);
       setStatus(err.kind === "quota" ? "quota" : "unavailable", check.value);

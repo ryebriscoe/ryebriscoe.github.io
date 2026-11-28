@@ -24,24 +24,18 @@ Models** certificate (DeepLearning.AI and AWS). It went live on 2026-11-23.
 
 | File | What it is |
 |---|---|
-| [decisions.md](decisions.md) | Every choice I made (D1–D28) and why |
 | [eval-results.md](eval-results.md) | Test scores before and after each change |
 | [model-comparison-answers.md](model-comparison-answers.md) | Four models answering the same 32 questions |
-| [evidence/](evidence/) | Raw results from my Colab model test |
-| [2026-11-10-rag-chatbot-design.md](2026-11-10-rag-chatbot-design.md) | The design I planned first |
-| [2026-11-12-rag-chatbot-plan.md](2026-11-12-rag-chatbot-plan.md) | The build plan, step by step |
-| [mockups/](mockups/) | The chat window design |
-| [hugging-face-setup.md](hugging-face-setup.md) | My Hugging Face setup checklist |
 
-## My main decisions
+## How I built it
 
-- **Planning (D1–D14):** keep my site on GitHub Pages and Jekyll, run the bot
-  on a free Hugging Face Space, and tune it with settings instead of training.
-- **Search (D15–D19):** mix meaning and keyword matching, and give a fixed
+- **Hosting:** my site stays on GitHub Pages and Jekyll, and the bot runs on
+  a free Hugging Face Space. I tune it with settings instead of training.
+- **Search:** it mixes meaning and keyword matching, and gives a fixed
   "not covered" reply when nothing matches.
-- **Model (D20–D24):** I tested models on Colab Pro, then moved to Groq so
-  visitors never hit a GPU limit. `gpt-oss-20b` scored best.
-- **Launch (D25–D28):** better source links, hourly content refresh, and
+- **Model:** I tested models on Colab Pro, then moved to Groq so visitors
+  never hit a GPU limit. `gpt-oss-20b` scored best.
+- **Launch:** source links on every answer, hourly content refresh, and
   question limits per visitor.
 
 ## Where the chatbot files are
