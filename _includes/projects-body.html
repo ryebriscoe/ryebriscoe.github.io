@@ -24,7 +24,9 @@
   meaning with a keyword bonus, and gpt-oss-20b on Groq writes a short answer
   from the top 4 chunks. I picked the model by testing four models on the same
   32 questions on Colab Pro, and every change was scored against that test set.
-  Content refreshes hourly, and each visitor has question limits.
+  On the final run it scored 100% on answer accuracy and 100% on refusing
+  questions it shouldn't answer. Content refreshes hourly, and each visitor has
+  question limits.
 </p>
 
 <ul class="chips">
@@ -37,6 +39,38 @@
   <li>JavaScript</li>
   <li>Jekyll</li>
   <li>GitHub Actions</li>
+</ul>
+
+<h2>Self-hosted home server and private cloud</h2>
+<p class="lede">2026 &middot; personal infrastructure project</p>
+
+<p>
+  I turned my old desktop into a home server that runs my media, photos, and
+  file sharing. It runs Ubuntu, and every service runs in Docker Compose:
+  Jellyfin for movies and shows, Immich for photos, and Samba for shared files.
+  After about 150 OS updates and a reboot, every service came back up on its own.
+</p>
+
+<p>
+  The GPU is passed into Docker with the NVIDIA Container Toolkit, so Jellyfin
+  can transcode H.264 and HEVC video in hardware and Immich can run face
+  recognition and photo search on CUDA. I can reach everything remotely through
+  Tailscale without opening a single port on my router. Every night restic makes
+  encrypted backups of the app configs and data to a local drive and to
+  Backblaze B2. Heartbeat monitoring alerts me if a backup fails, a service or
+  drive has a problem, the disk gets too full, or the server goes quiet.
+</p>
+
+<ul class="chips">
+  <li>Ubuntu</li>
+  <li>Docker Compose</li>
+  <li>NVIDIA Container Toolkit</li>
+  <li>Tailscale</li>
+  <li>restic</li>
+  <li>Backblaze B2</li>
+  <li>Jellyfin</li>
+  <li>Immich</li>
+  <li>Samba</li>
 </ul>
 
 <h2>B.A.D. (Basketball Action Detector)</h2>

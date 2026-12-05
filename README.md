@@ -10,7 +10,7 @@ Right now I'm at 16 courses done, with CST 336 and my capstone (CST 499) in prog
 
 - **Home:** about me, the program, my goals, and links to all 18 courses
 - **Coursework:** a page for every course with the catalog description and the work I did for it
-- **Projects:** B.A.D. (my basketball computer vision research project), my automated short-form video pipeline, and my freelance web development work
+- **Projects:** the RAG chatbot on the site, my self-hosted home server, B.A.D. (my basketball computer vision research project), my automated short-form video pipeline, and my freelance web development work
 - **Certifications:** IBM AI Engineering, Generative AI with Large Language Models, and Google Project Management, with progress bars and a link to my capstone proposal
 - **Resume:** a PDF of my current resume
 
