@@ -6,7 +6,7 @@ what's on my site, and it links to the page each answer came from.
 This is my applied project for the **Generative AI with Large Language
 Models** certificate (DeepLearning.AI and AWS). It went live on 2026-11-23.
 
-- **Try it:** [ryebriscoe.github.io](https://ryebriscoe.github.io). Click the `>_ ask` bubble in the bottom right.
+- **Try it:** [ariyabriscoe.dev](https://ariyabriscoe.dev). Click the `>_ ask` bubble in the bottom right.
 - **Backend code:** [github.com/ryebriscoe/portfolio-chatbot](https://github.com/ryebriscoe/portfolio-chatbot)
 - **Running app:** [huggingface.co/spaces/rye22/ask-about-ariya](https://huggingface.co/spaces/rye22/ask-about-ariya)
 
