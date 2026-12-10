@@ -7,6 +7,23 @@
 # courses_done / courses_total: course count for in-progress certs.
 #   The progress bar is worked out from these.
 
+- name: IBM AI Engineering
+  issuer: IBM Professional Certificate
+  url: https://www.coursera.org/professional-certificates/ai-engineer
+  status: completed
+  completed: Dec 2026
+  credential: /assets/docs/ibm-ai-engineering-certificate.pdf
+  verify: https://coursera.org/verify/professional-cert/XPWT9EI0PRAP
+  blurb: >-
+    Machine learning, deep learning, and generative AI across 13 courses. I
+    built a waste product classifier with VGG16 transfer learning (79% accuracy,
+    87% after fine-tuning), compared Keras and PyTorch CNNs that sort satellite
+    images into farmland or not (99.3% and 99.9% accuracy on 6,000 test images),
+    trained Vision Transformers in both frameworks, and finished with a Document
+    Q&A Bot: a RAG app that answers questions about an uploaded PDF using
+    LangChain, Chroma, IBM watsonx.ai, and Gradio.
+  tech: [Python, PyTorch, Keras, TensorFlow, LangChain, RAG, Vision Transformers]
+
 - name: Generative AI with Large Language Models
   issuer: DeepLearning.AI and AWS
   url: https://www.coursera.org/learn/generative-ai-with-llms
@@ -30,18 +47,3 @@
     Project planning, execution, risk management, and Agile delivery across
     7 courses, finished with a real-world capstone project.
   tech: [Agile, Scrum, Stakeholder management]
-
-- name: IBM AI Engineering
-  issuer: IBM Professional Certificate
-  url: https://www.coursera.org/professional-certificates/ai-engineer
-  status: in_progress
-  courses_done: 9
-  courses_total: 13
-  blurb: >-
-    Machine learning and deep learning for production AI systems, covering
-    model building, training, and deployment. So far I've built a waste
-    product classifier with VGG16 transfer learning (79% accuracy, 87% after
-    fine-tuning), compared Keras and PyTorch CNNs that sort satellite images
-    into farmland or not (99.3% and 99.9% accuracy on 6,000 test images), and
-    trained Vision Transformers in both frameworks.
-  tech: [Python, PyTorch, Keras, TensorFlow, Transfer learning, Vision Transformers]

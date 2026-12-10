@@ -8,7 +8,7 @@ permalink: /certifications/
 
 <h1>Certifications</h1>
 <p class="lede">
-  Professional certificates I have earned or am finishing alongside the degree,
+  Professional certificates I earned alongside the degree,
   chosen to put production tooling behind the coursework.
 </p>
 <p>
