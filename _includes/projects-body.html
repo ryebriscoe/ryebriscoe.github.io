@@ -19,8 +19,9 @@
 
 <p>
   Each time the site deploys, Jekyll exports its content as one JSON file. A
-  Gradio app on a Hugging Face Space splits it into chunks, embeds them with
-  bge-small (ONNX), and keeps the index in memory with NumPy. Search combines
+  Gradio app on a Hugging Face Space runs it through a LangChain pipeline: it
+  splits the pages into chunks, embeds them with bge-small, and keeps them in an
+  in-memory vector store. Search combines
   meaning with a keyword bonus, and gpt-oss-20b on Groq writes a short answer
   from the top 4 chunks. I picked the model by testing four models on the same
   32 questions on Colab Pro, and every change was scored against that test set.
@@ -32,10 +33,10 @@
 <ul class="chips">
   <li>Python</li>
   <li>RAG</li>
+  <li>LangChain</li>
   <li>Hugging Face</li>
   <li>Gradio</li>
   <li>Groq</li>
-  <li>NumPy</li>
   <li>JavaScript</li>
   <li>Jekyll</li>
   <li>GitHub Actions</li>
