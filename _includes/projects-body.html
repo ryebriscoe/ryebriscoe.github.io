@@ -110,30 +110,33 @@
   <li>Google Colab</li>
 </ul>
 
-<h2>Automated short-form video pipeline</h2>
-<p class="lede">2025</p>
+<h2>GameVault</h2>
+<p class="lede">CST 336 team project &middot; Fall 2026</p>
 
 <p>
-  A fully hands-off pipeline that writes, narrates, assembles, and publishes
-  kids' educational short-form videos to YouTube, Instagram, and TikTok. It has
-  produced 200+ videos and 600K+ total views.
+  A web app for keeping track of video games, built by a four person team. You
+  search for games through the IGDB API, add them to your library, and give each
+  one a status, a 1 to 5 rating, notes, and a favorite flag. It's live at
+  <a href="https://gamevault.paisatecni.co/">gamevault.paisatecni.co</a>.
 </p>
 
 <p>
-  An LLM writes each script, gTTS turns it into narration,
-  Pollinations.AI generates the visuals, and FFmpeg puts it all together into a
-  finished vertical video. n8n orchestrates the whole workflow on Railway.app, so
-  videos go out on a schedule across all three platforms without me touching
-  anything.
+  I built the MySQL database and the user authentication. The schema links users,
+  games, and library entries with foreign keys, blocks duplicate games, and keeps
+  ratings between 1 and 5. Accounts use bcrypt-hashed passwords and
+  express-session, and a <code>requireAuth</code> middleware keeps logged-out users
+  out of the protected routes. Code is on
+  <a href="https://github.com/ryebriscoe/Gamevault">GitHub</a>, and the
+  <a href="/courses/cst-336/">CST 336 page</a> has the report and demo video.
 </p>
 
 <ul class="chips">
-  <li>LLM</li>
-  <li>gTTS</li>
-  <li>Pollinations.AI</li>
-  <li>FFmpeg</li>
-  <li>n8n</li>
-  <li>Railway</li>
+  <li>Node.js</li>
+  <li>Express</li>
+  <li>EJS</li>
+  <li>MySQL</li>
+  <li>bcrypt</li>
+  <li>express-session</li>
 </ul>
 
 <h2>Freelance web development</h2>
