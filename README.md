@@ -4,7 +4,7 @@ Live site: **[ariyabriscoe.dev](https://ariyabriscoe.dev)**
 
 This is my portfolio and Individual Learning Plan for my CS degree at CSU Monterey Bay (B.S. Computer Science, Software Engineering concentration). I graduate in Fall 2026.
 
-Right now I'm at 17 courses done, including my capstone (CST 499), with CST 336 in progress this term.
+All 18 courses are done, including my capstone (CST 499).
 
 ## What's on the site
 
@@ -33,7 +33,7 @@ Right now I'm at 17 courses done, including my capstone (CST 499), with CST 336 
 | CST 462S | [Misinformation on social and video platforms](https://ariyabriscoe.dev/assets/docs/misinformation-on-social-and-video-platforms.pdf) | Team research paper |
 | CST 489 | [Certificate Track Proposal](https://ariyabriscoe.dev/assets/docs/capstone-certificate-track-proposal.pdf) | Capstone planning |
 
-CST 336 is in progress, so I'll add its code once the project is finished.
+CST 336's team project, GameVault, is at [github.com/ryebriscoe/Gamevault](https://github.com/ryebriscoe/Gamevault).
 
 ## Contact
 
